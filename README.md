@@ -10,9 +10,20 @@
 
 ## Sobre mim
 
+<table>
+<tr>
+<td width="180" align="center" valign="middle">
+<img src="foto.png" width="160" alt="Jorge Luiz Acioly"/>
+</td>
+<td valign="middle">
+
 Estudante de Bacharelado em Ciência da Computação no Instituto Federal do Ceará (IFCE), Campus Iguatu, com conclusão prevista para 2027.
 
 Tenho foco em desenvolvimento back-end, com ênfase em Programação Orientada a Objetos, princípios SOLID e criação de APIs REST com Spring Boot. Busco uma oportunidade de estágio em desenvolvimento de software.
+
+</td>
+</tr>
+</table>
 
 ---
 
